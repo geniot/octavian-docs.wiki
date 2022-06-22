@@ -1,4 +1,6 @@
-You can upload multiple files. [MuseScore](https://musescore.org/en) is the native format used in Octavian. 
+You can upload multiple files if they are placed in the same directory. Hold Shift and left click or click-and-drag a box around the files you want to select.
+
+[MuseScore](https://musescore.org/en) is the native format used in Octavian.
 
 Upload one mscz/mscx file per tune, other tune data files listed below are optional.
 
