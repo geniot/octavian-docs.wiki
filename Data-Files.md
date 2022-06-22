@@ -10,3 +10,6 @@ Upload one mscz/mscx file per tune, other tune data files listed below are optio
 | 2 | PNG | .png  | no| [a_thin_rowan_tree_cover.png](https://github.com/geniot/octavian-docs/blob/main/example/a_thin_rowan_tree_cover.png)| 250x250 image displayed in the catalogue. |
 | 3&#x2011;17 | TXT | <layout_name>.txt  | no| [b_griff_bajan.txt](https://github.com/geniot/octavian-docs/blob/main/example/b_griff_bajan.txt), [piano_right_hand.txt](https://github.com/geniot/octavian-docs/blob/main/example/piano_right_hand.txt)| Fingering for a layout. See available [Fingering Layouts](Fingering-Layouts) |
 
+Right click on a tune in **My Uploads** to open its context menu (_Edit, Delete_).
+
+You can upload additional files or newer versions of them in Edit mode.
