@@ -3,7 +3,7 @@
 
 Fingering files can be uploaded for all three instruments: __piano, button accordion, piano accordion__. 
 
-For __piano__ though you can set fingering directly in MuseScore. See [soul_melody.mscx](https://github.com/geniot/octavian-data/blob/master/piano/soul_melody/soul_melody.mscx) as an example.
+For __piano__ though you can also set fingering directly in MuseScore. See [soul_melody.mscx](https://github.com/geniot/octavian-data/blob/master/piano/soul_melody/soul_melody.mscx) as an example.
 
 ---
 
