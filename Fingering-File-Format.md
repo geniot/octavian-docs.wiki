@@ -1,3 +1,12 @@
+---
+**NOTE**
+
+Fingering files can be uploaded for all three instruments: __piano, button accordion, piano accordion__. 
+
+For __piano__ though you can set fingering directly in MuseScore. See [soul_melody.mscx](https://github.com/geniot/octavian-data/blob/master/piano/soul_melody/soul_melody.mscx) as an example.
+
+---
+
 - The name of the file is the name of a fingering layout (e.g. **b_griff_bajan.txt**)
 - A fingering file is a text file where each line represents a measure in a score (unrolled score, no repeat signs). 
 - Fingerings for left and right hand are provided in separate files.
