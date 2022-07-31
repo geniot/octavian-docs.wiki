@@ -12,4 +12,4 @@ You can upload multiple files if they are placed in the same directory. Hold Shi
 
 Right click on a tune in **My Uploads** to open its context menu (_Edit, Delete_).
 
-You can upload additional files or newer versions of them in Edit mode.
+You can upload additional files or newer versions of them in the Edit mode.
