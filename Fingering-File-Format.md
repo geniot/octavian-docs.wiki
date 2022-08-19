@@ -1,20 +1,20 @@
 ---
 **NOTE**
 
-Fingering files can be uploaded for all three instruments: __piano, button accordion, piano accordion__. 
+Fingering can be added using the fingering editor (which can be found in the player). 
 
-For __piano__ though you can also set fingering directly in MuseScore. See [soul_melody.mscx](https://github.com/geniot/octavian-data/blob/master/piano/soul_melody/soul_melody.mscx) as an example.
+For __piano__ you can also set fingering directly in MuseScore. See [soul_melody.mscx](https://github.com/geniot/octavian-data/blob/master/piano/soul_melody/soul_melody.mscx) as an example.
 
 ---
 
-- The name of the file is the name of a fingering layout (e.g. **b_griff_bajan.txt**)
-- A fingering file is a text file where each line represents a measure in a score (unrolled score, no repeat signs). 
-- Fingerings for left and right hand are provided in separate files.
+- In fingering text each line represents a measure in a score (original uploaded score with all repeat signs). 
+- Fingerings for left and right hand are provided separately.
 - Numbers represent fingers with 1 = thumb, 5 = pinkie.
 - Spaces between numbers mean notes are played one after another (as in measure 4, see below). No spaces in a group of numbers is a chord (measures 1, 2, 3).
 - Numbers in a chord map to notes from lowest to hightest. 
 - Numbers in square brackets mean accordion keys that should be pressed. There are alternative keys for each note and you can specify which key to press.
-- If a key number (in square brackets) is not specified all variants are highlighted for the left hand and the default variant from the main three rows is highlighted for the right hand.
+- If a key number (in square brackets) is not specified the best guessed key is highlighted for the left hand and the default variant from the main three rows is highlighted for the right hand.
+- For piano you can specify a finger switch using underscore, e.g. '1_2' means 'start with the thumb, then holding the key down switch to the point finger'.
 
 ![](https://raw.githubusercontent.com/geniot/octavian-docs/main/screenshots/fingering.png)
 
