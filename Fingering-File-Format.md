@@ -3,8 +3,6 @@
 
 Fingering can be added using the fingering editor (which can be found in the player). 
 
-For __piano__ you can also set fingering directly in MuseScore. See [soul_melody.mscx](https://github.com/geniot/octavian-data/blob/master/piano/soul_melody/soul_melody.mscx) as an example.
-
 ---
 
 - In fingering text each line represents a measure in a score (original uploaded score with all repeat signs). 
