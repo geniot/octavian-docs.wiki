@@ -1,4 +1,4 @@
-[MuseScore](https://musescore.org/en) is the native format used in Octavian.
+[MuseScore](https://musescore.org/en) is the native format used in Octavian. We currently support version 3.6.2 (https://musescore.org/en/3.6.2)
 
 Upload one mscz/mscx file per tune, cover file is optional.
 
