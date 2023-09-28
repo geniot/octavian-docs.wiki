@@ -7,7 +7,7 @@ Upload one mscz/mscx file per tune, cover file is optional.
 | 1 | MSCZ/MSCX  | .mscz/.mscx  | yes | [a_thin_rowan_tree.mscz](https://github.com/geniot/octavian-docs/blob/main/example/a_thin_rowan_tree.mscz)| MSCZ is the compressed XML format used in MuseScore, MSCX is its uncompressed counterpart. |
 | 2 | PNG | .png  | no| [a_thin_rowan_tree_cover.png](https://github.com/geniot/octavian-docs/blob/main/example/a_thin_rowan_tree_cover.png)| 250x250 image displayed in the catalogue. |
 
-You can upload multiple files if they are placed in the same directory. Hold Shift and left click or click-and-drag a box around the files you want to select.
+You can upload both the tune and the cover file at the same time if these files are placed in the same directory. Hold Shift and left click or click-and-drag a box around the files you want to select.
 
 Right click on a tune in **My Uploads** to open its context menu (_Edit, Delete_).
 
