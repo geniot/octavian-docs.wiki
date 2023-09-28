@@ -9,6 +9,6 @@ Upload one mscz/mscx file per tune, cover file is optional.
 
 You can upload both the tune and the cover file at the same time if these files are placed in the same directory. Hold Shift and left click or click-and-drag a box around the files you want to select.
 
-Right click on a tune in **My Uploads** to open its context menu (_Edit, Delete_).
+To edit or delete created tunes right click on a tune in **My Uploads** to open its context menu.
 
 You can upload newer versions of files in the Edit mode. Newer versions will replace the current ones.
